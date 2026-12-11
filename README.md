@@ -41,7 +41,7 @@ is a byte-identical copy of the kit's `sdk/ts/makefun-bot.ts`.
 - Fees: 0.819 SOL curve + 0.096 SOL tx; +1.497 SOL at 2x fees
 - Guardrails met (257 coins with a round trip ≥ 0.01 SOL, drawdown ≤ 50%)
 - Determinism: L1 regrade reproduced byte for byte
-- result_sha256: `9d4e0ceff7d9bf76ab2f830f46985103422cca6cc856e3ea644223dd6c0194d1`
+- result_sha256: `9ca5853b24e876b1deae1b326a51372c0c4b7c06943d05d59a352a0476307cf3` (committed grade)
 - action_log_sha256: `92395ea6bca4ecb200ff7a4e872f9471deed971735ff5a4d60c7fd86bbddb652`
 - Stress (`grade-local --stress 20`): 20 of 20 rebuilt copies lost money
   (median −2.56, p10 −4.10, p90 −1.28 SOL); the dev score sits above all 20.
